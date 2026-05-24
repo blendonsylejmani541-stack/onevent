@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="sq">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+
+<title>ON EVENT</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500;600;700&family=Montserrat:wght@300;400;500&display=swap" rel="stylesheet">
+
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+body{
+font-family:'Montserrat',sans-serif;
+background:#f7f4ef;
+color:#222;
+}
+
+.hero{
+height:100vh;
+background:
+linear-gradient(rgba(0,0,0,0.45),rgba(0,0,0,0.45)),
+url('https://images.unsplash.com/photo-1511285560929-80b456fea0bc?q=80&w=1600&auto=format&fit=crop');
+background-size:cover;
+background-position:center;
+display:flex;
+align-items:center;
+justify-content:center;
+text-align:center;
+padding:20px;
+}
+
+.hero-content{
+max-width:900px;
+color:white;
+}
+
+.logo{
+font-family:'Cormorant Garamond',serif;
+font-size:90px;
+font-weight:600;
+letter-spacing:5px;
+}
+
+.subtitle{
+margin-top:10px;
+font-size:18px;
+letter-spacing:6px;
+color:#d6b16c;
+text-transform:uppercase;
+}
+
+.desc{
+margin-top:30px;
+font-size:22px;
+line-height:1.8;
+}
+
+.btn{
+display:inline-block;
+margin-top:40px;
+padding:15px 40px;
+background:#d6b16c;
+color:black;
+text-decoration:none;
+border-radius:50px;
+font-weight:600;
+transition:0.3s;
+}
+
+.btn:hover{
+transform:scale(1.05);
+}
+
+.section{
+padding:100px 20px;
+max-width:1200px;
+margin:auto;
+}
+
+.section-title{
+text-align:center;
+font-family:'Cormorant Garamond',serif;
+font-size:60px;
+margin-bottom:20px;
+}
+
+.section-text{
+text-align:center;
+max-width:850px;
+margin:auto;
+font-size:20px;
+line-height:1.9;
+color:#555;
+}
+
+.packages{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+gap:30px;
+margin-top:70px;
+}
+
+.card{
+background:white;
+padding:40px;
+border-radius:25px;
+box-shadow:0 10px 30px rgba(0,0,0,0.08);
+border:1px solid #e8dcc5;
+}
+
+.card h3{
+font-family:'Cormorant Garamond',serif;
+font-size:42px;
+text-align:center;
+margin-bottom:30px;
+}
+
+.card ul{
+list-style:none;
+line-height:2.2;
+font-size:18px;
+}
+
+.socials{
+background:#1f2a1f;
+padding:80px 20px;
+color:white;
+text-align:center;
+}
+
+.socials h2{
+font-family:'Cormorant Garamond',serif;
+font-size:55px;
+margin-bottom:30px;
+}
+
+.socials p{
+font-size:22px;
+margin:15px 0;
+}
+
+.socials a{
+color:#d6b16c;
+text-decoration:none;
+}
+
+.footer{
+background:black;
+color:#aaa;
+text-align:center;
+padding:25px;
+font-size:15px;
+}
+</style>
+</head>
+
+<body>
+
+<section class="hero">
+<div class="hero-content">
+
+<h1 class="logo">ON EVENT</h1>
+
+<p class="subtitle">Wedding Photo & Video</p>
+
+<p class="desc">
+Kujtime që zgjasin përgjithmonë.<br><br>
+
+On Event është kompani e specializuar në fotografi dhe videografi
+për dasma dhe ahengje.<br>
+
+Që nga viti 2021, me pasion dhe përkushtim krijojmë kujtime unike,
+emocione të vërteta dhe momente që mbesin përgjithmonë.
+</p>
+
+<a href="tel:+38345994454" class="btn">
+Rezervo Tani
+</a>
+
+</div>
+</section>
+
+<section class="section">
+
+<h2 class="section-title">Pakot Tona</h2>
+
+<p class="section-text">
+Zgjidh paketën që përshtatet ditës tuaj speciale.
+</p>
+
+<div class="packages">
+
+<div class="card">
+<h3>Pako Basic</h3>
+
+<ul>
+<li>✓ Fotoshooting</li>
+<li>✓ Fotograf</li>
+<li>✓ Kamerman</li>
+<li>✓ Kran</li>
+<li>✓ Foto Express</li>
+</ul>
+</div>
+
+<div class="card">
+<h3>Pako Premium</h3>
+
+<ul>
+<li>✓ Fotoshooting</li>
+<li>✓ Love Story</li>
+<li>✓ Fotograf</li>
+<li>✓ Kamerman</li>
+<li>✓ Kran</li>
+<li>✓ Foto Express</li>
+</ul>
+</div>
+
+<div class="card">
+<h3>Pako High Class</h3>
+
+<ul>
+<li>✓ Fotoshooting</li>
+<li>✓ Love Story</li>
+<li>✓ Fotograf</li>
+<li>✓ Kamerman</li>
+<li>✓ Kran</li>
+<li>✓ Kamer Filmike</li>
+<li>✓ Foto Express</li>
+</ul>
+</div>
+
+</div>
+</section>
+
+<section class="socials">
+
+<h2>Kontakti</h2>
+
+<p>📞 <a href="tel:+38345994454">045-994-454</a></p>
+
+<p>
+📸 Instagram:
+<a href="https://instagram.com/onevent___">
+@onevent___
+</a>
+</p>
+
+<p>
+📘 Facebook:
+<a href="#">
+ON EVENT
+</a>
+</p>
+
+<p>
+🎵 TikTok:
+<a href="https://tiktok.com/@on_event__">
+@on_event__
+</a>
+</p>
+
+</section>
+
+<div class="footer">
+© 2026 ON EVENT — Të gjitha të drejtat e rezervuara.
+</div>
+
+</body>
+</html>
